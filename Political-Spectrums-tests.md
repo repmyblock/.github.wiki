@@ -1,1 +1,1 @@
-polispectrumtest.com
+* polispectrumtest.com
